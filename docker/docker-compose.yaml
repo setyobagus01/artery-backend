@@ -1,0 +1,12 @@
+services:
+  postgres:
+    image: postgres:latest
+    container_name: artery-container
+    restart: always
+    environment:
+      POSTGRES_USER: artery
+      POSTGRES_PASSWORD: micron8005
+      POSTGRES_DB: artery_db
+    ports:
+      - "5433:5432"
+  
